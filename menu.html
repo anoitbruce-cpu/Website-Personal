@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Menu - P4BUCE COFFEE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+<!-- ========== NAVBAR ========== -->
+<header class="navbar">
+  <div class="brand">
+    <img src="logo.jpg" class="logo" alt="Logo">
+    <span>P4BUCE COFFEE</span>
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html" class="active">Menu</a>
+    <a href="promo.html">Promo</a>
+    <a href="about.html">Tentang</a>
+    <a href="contact.html">Kontak</a>
+  </nav>
+</header>
+
+<!-- ========== MENU KOPI ========== -->
+<section class="section">
+  <h2>Menu Kopi</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="espresso.jpeg" alt="Espresso">
+      <h3>Espresso</h3>
+      <p>Rp 20.000</p>
+      <button class="btn small" onclick="addToCart('Espresso',20000)">Pesan</button>
+    </div>
+
+    <div class="card">
+      <img src="cappucino.jpeg" alt="Cappuccino">
+      <h3>Cappuccino</h3>
+      <p>Rp 25.000</p>
+      <button class="btn small" onclick="addToCart('Cappuccino',25000)">Pesan</button>
+    </div>
+
+    <div class="card">
+      <img src="latte.jpeg" alt="Latte">
+      <h3>Latte</h3>
+      <p>Rp 27.000</p>
+      <button class="btn small" onclick="addToCart('Latte',27000)">Pesan</button>
+    </div>
+
+    <div class="card">
+      <img src="americano.jpeg" alt="Americano">
+      <h3>Americano</h3>
+      <p>Rp 23.000</p>
+      <button class="btn small" onclick="addToCart('Americano',23000)">Pesan</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ========== MENU SNACK ========== -->
+<section class="section">
+  <h2>Menu Snack</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="piscok.jpeg" alt="Pisang Coklat">
+      <h3>Pisang Coklat</h3>
+      <p>Rp 15.000</p>
+      <button class="btn small" onclick="addToCart('Pisang Coklat',15000)">Pesan</button>
+    </div>
+
+    <div class="card">
+      <img src="jagung.jpeg" alt="Jagung Bakar">
+      <h3>Jagung Bakar</h3>
+      <p>Rp 15.000</p>
+      <button class="btn small" onclick="addToCart('Jagung Bakar',15000)">Pesan</button>
+    </div>
+
+    <div class="card">
+      <img src="french fries.jpeg" alt="Kentang Goreng">
+      <h3>Kentang Goreng</h3>
+      <p>Rp 18.000</p>
+      <button class="btn small" onclick="addToCart('Kentang Goreng',18000)">Pesan</button>
+    </div>
+
+    <div class="card">
+      <img src="burger.jpeg" alt="Burger">
+      <h3>Burger</h3>
+      <p>Rp 22.000</p>
+      <button class="btn small" onclick="addToCart('Burger',22000)">Pesan</button>
+    </div>
+
+    <div class="card">
+      <img src="nugget.jpeg" alt="Nugget">
+      <h3>Nugget</h3>
+      <p>Rp 17.000</p>
+      <button class="btn small" onclick="addToCart('Nugget',17000)">Pesan</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ========== TOMBOL CHECKOUT ========== -->
+<div style="text-align:center;margin:50px 0">
+  <a href="checkout.html">
+    <button class="btn">Checkout 🛒</button>
+  </a>
+</div>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  © 2026 P4BUCE COFFEE
+</footer>
+
+</div>
+<script src="main.js"></script>
+</body>
+</html>
